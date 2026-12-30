@@ -1,0 +1,402 @@
+Cryptographic Timestamp Proof — paper_hadwiger_illumination_projections lean_v1
+===============================================================================
+
+This document certifies the exact cryptographic SHA-256 fingerprint(s) of the artifact(s) listed below
+at the stated UTC time(s), using zero-trust, independently verifiable third-party timestamping protocols.
+Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs.
+
+Timestamp Status at a Glance
+----------------------------
+- Certified Artifact / Version: paper_hadwiger_illumination_projections lean_v1
+- Proof Package Generated: 2026-12-30 06:18:04 UTC
+- Manifest (SHA256SUMS.txt) SHA-256: 10d045db561708627e7c79d55ff391122c152a731c317d9f8e9e0b8c69c9a980
+- RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-30 06:17:58 UTC (signed by DigiCert, serial 0x2AE46E6113EF1D69F3DC304CDFC1D178; verified locally with OpenSSL against system CA root bundle)
+- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-30 06:17 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+
+Certified Files & Exact SHA-256 Fingerprints
+--------------------------------------------
+  File | Size (bytes) | SHA-256
+  lean/.gitignore | 38 | ad0146e2f931c874d71597f60103e1c912a220504971d4871583ae7b60a4b70b
+  lean/CLAIM_MAP.tsv | 10,099 | 94c4e9aec1b03d4ee0f638945d905b41c46a7d99b04e4507b5b5d002a011da8e
+  lean/Challenge.lean | 74,428 | b209869428285c28cac67bec5b416bdd0ee566340b877ffc4dab893c3eb55555
+  lean/HadwigerChromatic/Core/Basic.lean | 34,008 | 0ea327efb1a3ab0eb829bae6c2a02dfbf4aaf0c3db316cfb59c17f2fb7fff9b8
+  lean/HadwigerChromatic/Core/DanzerGrunbaum.lean | 212,645 | 31d941b4e5ce89e770572d2ce918ad4627986afb3df954535fc9a21af10c2502
+  lean/HadwigerChromatic/Core/FiberTilt.lean | 16,169 | c45af31b2d89d500c5ed8a0440fb732843654c44052a0ea03353e70a545179a9
+  lean/HadwigerChromatic/Core/FiberTiltBridge.lean | 101,245 | 0b6536fb9b58c5d024e0f3ca1c29d434a8171208ba1dc6873215e2c3db836b0e
+  lean/HadwigerChromatic/Core/Parallelotope.lean | 12,599 | c0cdef8310c24d04c73688ed64dd646c2609baf48eb690e17a248aa6caa209e3
+  lean/HadwigerChromatic/Core/PlanarCross.lean | 73,443 | 102c080b86ba0244c5cd345abc3cd91eae046940352fb7280f2233558f9f3322
+  lean/HadwigerChromatic/Core/Witnesses.lean | 11,842 | 84abc76b384176c4d1778f746a15aef99f6cc269938e4ee6e4a43e3995ada295
+  lean/HadwigerChromatic/Defs.lean | 53,183 | 7a2caf755010430fdadd742978fe19735e9dd67429e891452e5146f9290c0ef2
+  lean/HadwigerChromatic/ThreeDim/ClosedCap.lean | 443,343 | b39518abfad4fe17c94bc9ab9d876b24ec4af1f580fa77d7925789def3a38193
+  lean/HadwigerChromatic/ThreeDim/ClosedCapTower.lean | 160,971 | dda48496e4051e76458f7be463edf4cc1ef1369b72b509546071533236fad3d7
+  lean/HadwigerChromatic/ThreeDim/EightColors.lean | 111,059 | d1549a4e3b22ac84e466b5cfea05bb9efcbeac3bc7a98e8451cfcb5b1f1f05b7
+  lean/LICENSE | 56 | 77edf2bbf032f4186ccda312f22f19d32ae029a03b1d2bff501ed8450903aca7
+  lean/PrintAxioms.lean | 2,939 | 861f5f6c9d9957aa8b749f399facd513ea475bebf34dca5964b8b1846ee810c9
+  lean/Projection/Achieve.lean | 2,459 | 3552ecb5a1c68bf4ca6327044cc40ac8852929a836f95321afe97a683dc43704
+  lean/Projection/AmbientFrame.lean | 1,522 | a5d11e2cde2ccff3fd66f115d003e32ef516fda8e867800c374f086d04325e96
+  lean/Projection/Amortized.lean | 3,162 | d386d888a6626f6b08a583ca62dfbab4d2745f183aff11f9a2dc87eab1089148
+  lean/Projection/ArbitraryMetric.lean | 4,510 | f360f7b036eea0efd0bf9707ddf675e691c1d87c36c46d3f47d6702f224c94f3
+  lean/Projection/AsymScale.lean | 2,161 | 5cf02f7cdf12e5dad387eafd702a0ff95df7b66da378099a1679c724bd1b9977
+  lean/Projection/AvoidPoint.lean | 9,012 | 218ea35416e862f1bcf426109747fe221163721633e2d99a81ac128836c04dcd
+  lean/Projection/AxisClose.lean | 1,099 | ef48e218a5498e62f937bc6732fe086f3285cee124a0c7bd6396013b267df94c
+  lean/Projection/AxisFill.lean | 3,572 | 6dd6aa825e18c4c04f0052143649f68ee343c42bc3eac4d68c7d1e3c08189f03
+  lean/Projection/Backward.lean | 380 | 369147fb3b92a55adf550b0c433733790790c409d8c81ce6849e1c61796c1601
+  lean/Projection/BackwardBase.lean | 1,864 | d55d144bc4878988fed32b56eb22bd8808e747634ac2b2661fd7471f65bfc492
+  lean/Projection/BackwardFacts.lean | 1,876 | 8eb0321964a37df3f69a1c6eed24b8f3b5a59743f88c97b686f242bc8c0d554c
+  lean/Projection/BackwardTerminal.lean | 1,161 | 1825d5660b72daceb0c26856981ce95cd50371989daaee78f8f9eef36bb8379d
+  lean/Projection/BackwardUpper.lean | 2,874 | faae02d596abc7f169f13477af36616c917668fb954df1f1e9d4152924313c59
+  lean/Projection/BadFraction.lean | 3,258 | b47e8a5d8283cb11c5ad13455d469efa7213ed43433932429f18a8320950068d
+  lean/Projection/BandEnergy.lean | 1,274 | 8f6aeafdc71de2873b43cf585a06b8bf606b9379eeaf1862c57e558d7ed3fc16
+  lean/Projection/BandInverse.lean | 4,071 | 5cc70cefbef8c6f6c7829513da086a73b49de3f10869cdd22eebb22a49a6b4fb
+  lean/Projection/BandSize.lean | 2,422 | 73ad680360acda319783b5ded7f873e99338b04ea3870f517ce42bf218fc2d31
+  lean/Projection/BandTarget.lean | 3,191 | 63516e10938ac46e806fd333043b1ebbb98cf230e47cb92b978edde9b32199bd
+  lean/Projection/Binary.lean | 2,763 | a210d0129e1da6fbffebca6bcb47d9fb790e605dc3bd2cc8234b37606f5f1bfb
+  lean/Projection/BinaryColumns.lean | 3,807 | ba7641cb58fe0ca544188dca1cf6939e2741661f7018e6a3ab4140ec98c45a6b
+  lean/Projection/BlockArithmetic.lean | 2,255 | 5ee78d0cd364f8d8b6b13792df99f94b211aa06429eaf171024d0092a770b386
+  lean/Projection/BlockAxis.lean | 2,033 | 52b3dd252d9070106a0889e05aa810230adf1081faf946687d27f5a19fe438b7
+  lean/Projection/BlockCircle.lean | 6,914 | 11a73f3777fef3056dc9bc172165a9404b32990e9f0d356081e5ca9afe2a0b85
+  lean/Projection/BlockCost.lean | 2,666 | 48d4d7729b0a482aa00dc7590a7f4cadff98d830603bfeec30f01dc6b02be2b8
+  lean/Projection/BlockDistinct.lean | 3,093 | 5d8752248b50c685fbc3b0e0fa41b0600932fb8892730d40036a847ed6c32854
+  lean/Projection/BlockEmbed.lean | 2,051 | a29df9a6178f3dcb7b3e8eef0aef326ca8ef060533ea892039ad5b1a064314ca
+  lean/Projection/BlockEnergy.lean | 1,858 | 56a1fa4877de2dc2c110ed9a137995223045add2bc0297e1ca1061f2894332de
+  lean/Projection/BlockFeasible.lean | 2,813 | 82ba9cb5143a67b9fc8ea55a8e1f1dfbd0b6aeaa5b985e69695930d27b48c8af
+  lean/Projection/BlockFresh.lean | 3,151 | 3d55b3c188e67566ca16ca2896caffd1b738dd4ea943099b36d1e2535be23c75
+  lean/Projection/BlockGain.lean | 2,926 | 9b84bdaa5400a3e9f2037bb68641acea376588add8f931610bbd175be28af92d
+  lean/Projection/BlockLog.lean | 1,819 | 89d03a834ac1d0b37ac19dab88a38e0adfa7dbce0c1c384bf5180be6ed12705b
+  lean/Projection/BlockPacking.lean | 7,532 | e709911f421602ba5d39582c151541a1eb48a24074417972b83fca059987f67c
+  lean/Projection/BlockPlacement.lean | 2,598 | 9410aa0e6cae7df5a276adc63930baf0521b7116f38b771347a0055291772df1
+  lean/Projection/BlockSize.lean | 2,182 | 60ad469d9fbcec74116e0570d9875744328354a2fd6ff1927b45d284096b51bd
+  lean/Projection/BlockSteps.lean | 2,394 | 05ed248d99e53720bdd20c911123183c7a557727eedff58baca5122ad4350756
+  lean/Projection/BlockSum.lean | 3,125 | 0635a3782441e7b6448606971986404ed42c393fc1d02a31029c25f860d610c3
+  lean/Projection/BlockSupport.lean | 1,780 | 61a3f91613b396d8bbecd52935cdc4aaafc4fbe4a73df85b0e25a51bc55d428e
+  lean/Projection/BlockTotals.lean | 1,394 | b684163818038b77ef353cc7fe1b8deac44919e356ec1613615919ae7f696ba2
+  lean/Projection/BlockTotalsBound.lean | 1,832 | 26820825421b2abfdfeedd669ba1ed3f27eb94c6cd8e399e5197cd6a0ff14c08
+  lean/Projection/Blocks.lean | 1,612 | 9a1d395a7fcd4bc3ce99f1777b84b0b09cf6c135cadb64af94fc58c8d4939a7e
+  lean/Projection/BudgetNat.lean | 1,840 | d2ef839b0ab916bd1cb218f8d3e6de04e6761d3f37391b215b929b21ef95aef8
+  lean/Projection/CalendarIndex.lean | 2,040 | 1d65c16d369206cbe8afd2af432988e4663341d227821bdbad7b747d71d45885
+  lean/Projection/CapBinary.lean | 2,027 | 69bdee336154f07c846a31211bd956cb41b87de81fcf70ea08468a452bc39a6a
+  lean/Projection/CapCost.lean | 728 | d0016d9568b0c88e3013a4e363e49affb03301e388ff7bd9c4266cf4d0774fbb
+  lean/Projection/CapCover.lean | 6,613 | 5b79d7e974d3ae823bf72b41253e26f0ee5c0d0e686f4e55d5e6b85f1774318d
+  lean/Projection/CapThree.lean | 5,787 | 3c5c4ff3fee30aa5f94bcd39a455bd3619f4e798827942b1c2237c07147e47d2
+  lean/Projection/CellMatch.lean | 2,762 | 64adcc1ef15440b555a11f53371c61a0f98d6f9f315ce7ac2b99df65489edc70
+  lean/Projection/ChooseMask.lean | 2,031 | 6ed678a55ac3409f6e05054fef855c05c06ba99851fa2595db50fa7c9aaba1e7
+  lean/Projection/ClipContinuous.lean | 8,414 | cbc5d577fa40b12e6777a39282359e19b572008735ad12d0580f1c87eb507d52
+  lean/Projection/ClipFloor.lean | 5,269 | b1c5106d078aa192f2870b5ee48846a0736df7eae8cb4c586bbcf08e2ae2ab11
+  lean/Projection/ClipInverse.lean | 3,655 | 9eb85c637347b8348abaf8a6e823fd272e74e33b9e313f5d9d72655b933557b0
+  lean/Projection/ClipMono.lean | 2,371 | dc3e6f8db99bd99ec486c8e49bb1c2a5ce1a28eb17695425c1581592596dc546
+  lean/Projection/ClipStrict.lean | 7,084 | c7ac0b623253259f4a9cfd5ed6bfc1135b5c70bd5b9728fb7e3f6582aa0c0039
+  lean/Projection/ClippedRate.lean | 3,400 | 7105f6afd45474defc752a7d44b5a8303618a16c95a3e2105b4b31779db2c6a3
+  lean/Projection/ClippingIntegral.lean | 1,379 | 3770cefa3992f92e58229ba58ccae3ee022c587b4a4c482e62ba6af112e7de67
+  lean/Projection/ClosedForm.lean | 3,917 | f3ec4242d9f1b76a4e304d3bf9958571c826715ca61b993400b4b6d7f4062ddc
+  lean/Projection/CoarseSlices.lean | 5,676 | 47db978252ff39bd61e265dcdd324c46873e0a2e00c9bd66bd2cefb7ee89aead
+  lean/Projection/CoarseTarget.lean | 2,832 | 03ba04e55fcd30e6c88c7265745df0ccd12d7bcb745cf1d4a1dcc62492d4ac96
+  lean/Projection/CodimMany.lean | 1,202 | e7090b764b001c58343d4ce2b2d92357f56b1b479a308b3bdf5491bf0f49f3a3
+  lean/Projection/Collapsed.lean | 2,695 | f180b94b0e0c3e75ad48e56c9b045c15819e82652534c626aae5b24de574d5bc
+  lean/Projection/ColumnLift.lean | 1,835 | 2a1d4638087fa935eff180091fccb2a1b55bf7700938a2d275cede37956dfaae
+  lean/Projection/ColumnMove.lean | 2,514 | 8b1910c2ada0c96ce84213a59327c7e4ce323a2638746edfd5b73b15cb360baa
+  lean/Projection/ColumnSavings.lean | 5,245 | 470db1169c7b3f37c9290169747f654f3027702836b7b0e93356be117c3c2fb8
+  lean/Projection/ColumnSlots.lean | 2,795 | b16109a3bd2499ceac759790d400fdc8fd86fa43040d65294fb8643c7aa19520
+  lean/Projection/ColumnUnique.lean | 2,835 | 3626c43c1921118ef17e32181514d034c14b47debe257b449b43bc595347d215
+  lean/Projection/Columns.lean | 5,522 | 31415e516633c06530788322c989c0d2cf47149e20742bb8ff00673258f9d04d
+  lean/Projection/CombineTest.lean | 2,653 | ed538588071392f61172d902e34e48e390a929f8dbaa7837de465b846f2e51cb
+  lean/Projection/Composition.lean | 2,356 | 32610487b605443248b2985550e43240208bfe21eb5749850bf241c1d668ff58
+  lean/Projection/CoreTower.lean | 3,531 | 139289ee5739cddd48853ac394d10caff2778e4d0353cb9ea3d91ac9c55eb70a
+  lean/Projection/CostBound.lean | 1,749 | c7977514ecf64d9153ff0d2d128a2e2b3b5a4511ba9a02a0d4846b2e5569d6ff
+  lean/Projection/CostRestrict.lean | 1,515 | fa14db59162725692209a23a1cf9506c22d4cce10f675fdbf3a7fd8f4b506aa2
+  lean/Projection/CountStages.lean | 2,023 | f31c1b8d31f3d58100e91aa3ae60fff962720afb62cab282783bcc7c793b3a1b
+  lean/Projection/CoverCharge.lean | 4,657 | 42f25d8af5c45c763d17c0d8057cabd989e150fc7c9df575edbb993a1a11a0ed
+  lean/Projection/Critical.lean | 1,032 | 1bf9a36acd3ae7b70d5fa07fc2be9a109a57330922ed66a13a10c19147072505
+  lean/Projection/CutBinomial.lean | 2,040 | 682f06cf764e6040e6e2ad827cf8814453961ff09c49b87c4872eea77cf5b6cc
+  lean/Projection/CutBoth.lean | 1,960 | 758bb00a299320aab72c7f4e482f79e25968eb5dabb5e9e7ac6240c8c45ab1e6
+  lean/Projection/CutOpen.lean | 3,209 | 2ad2e2ef75779a6a9d94557484f567787c76620c609fba0e35e6d46bdb9acede
+  lean/Projection/CutSigns.lean | 4,111 | 7f0b3ceb45967ba8944eeba592518a2118c9d695fa74c0b7cf3034336044d711
+  lean/Projection/CutTrace.lean | 2,913 | 126258017bb387fe159509ccafc9a652ef25b6da1007b0234d0ee179cc53d544
+  lean/Projection/Cutoff.lean | 785 | dcc1b4fb29c20c0d90227b636c7e17818f2cc42a7fad34b60c79b3e908a9b092
+  lean/Projection/Deletion.lean | 5,349 | fa4785e9acd5c60d1da1751d80b80dfe7b15d6ba89c356dfc1536a32c2b88532
+  lean/Projection/DensityValue.lean | 3,915 | f6e4b787feff61f9ea048a1aed627f03caca96dc27242d2f399a283f19b4d43f
+  lean/Projection/DescendEdge.lean | 9,492 | 0641c4b654659f83ed255bc5685f1f65524f1e542c3d1579f0972c0b4a7cf629
+  lean/Projection/Diagonal.lean | 3,281 | aa22c2c3b6762748617a0cd148b9e0d04caad905138c1f188c8ecb623bf6a81e
+  lean/Projection/Direction.lean | 3,607 | 2ee85835e950ba32923de3f5110f7797f4111b9252402b3b65534743c4971297
+  lean/Projection/DistanceOne.lean | 6,317 | c885d1a21eead55d62f63a7beb692e4c3ceca2664f1dc2e39923330d1f2ce55a
+  lean/Projection/DoubleSavings.lean | 5,330 | 9dfa4bfc24068e15ef9d4c058bdf08a2234fa773ce414d19dcbdaad953341ab9
+  lean/Projection/Downset.lean | 3,991 | 9ea39791c8a966c4ecd1e52ab54be481cd6070892af32a345239b260c51636bc
+  lean/Projection/Downward.lean | 5,609 | ecf76087202b15ca579ef0b265f1377c290fd935e5412f612b02d212eb7ddad9
+  lean/Projection/DyadicCompare.lean | 3,555 | fcf8cef680c81a1d79ba19f3d93f9fd516ee8a9bbee5c98b057c20f6066be496
+  lean/Projection/DyadicLayers.lean | 2,332 | fe9dbf6ee64aa6df6c8ab50ce8112a95f0ef4050383e3d0a7492a0788ce3834b
+  lean/Projection/EigenData.lean | 1,610 | 8548ddfde4fa9e638da65a6458589d66e3a06a6e3f8261101864f7cf2de80dbc
+  lean/Projection/EndpointMass.lean | 8,572 | 3a970a945c199e00ea502262f9d21208fbeda5bbbcb86cc75e1064b893dd9075
+  lean/Projection/EntropyConst.lean | 1,641 | 22f17723340bb00b0ed226172b96d028fe508a7bb56d8bf62ef86a28f51f3df2
+  lean/Projection/EntropyDerivative.lean | 5,003 | 26f34890fa06e5e7d2282459c91c658b81c430e7d28dc460d58b31be6a0bc358
+  lean/Projection/Envelope.lean | 770 | 83072e06eec7e047e5c008e1a6cf1e699f9dc057895c465ea546455e0637f9f2
+  lean/Projection/EnvelopeIneq.lean | 3,984 | ae4f11a0469ae94a5504e8758d7f22f24a0107da2513753cfb7db6c240a7cb6b
+  lean/Projection/EnvelopePoint.lean | 1,298 | 0a4a621df5c4230ee65c097e0dadf472ef040325383d2fe16edbd073a5d1096b
+  lean/Projection/EscapeCount.lean | 1,468 | 135423d90f366269615ec52f2d631e137b76b4214f0c8633278e0289aad4ae06
+  lean/Projection/ExcessMax.lean | 4,805 | 3cfb4126ee9eb03e822f532fd181d6ffc41676e6a941920399a94d02a66406b7
+  lean/Projection/ExtendLights.lean | 7,080 | fe18a8e19d494a769f1f39c0c760813be4772f875e1cbfe107fda4463520f5f9
+  lean/Projection/ExtraLights.lean | 4,638 | 24c85c139608bb745282acad2f13a6acf8a3e06423178defd28d11aba0dd14dd
+  lean/Projection/FaceChoice.lean | 5,298 | 18fe2bb70c2b5f1d9e8676de423e8d02b11ebb021387e4bc01678c441097b028
+  lean/Projection/FaceForms.lean | 2,395 | aa894755057b1c6c531c0c65152ec57ec551a6f5f4e6bb26a4d5a87cd3dc38ab
+  lean/Projection/FaceHit.lean | 1,084 | e110279549280ceffe3b5a29c87a53bb131ecb84711f9629bf29a043a6bedadf
+  lean/Projection/FaceMargin.lean | 6,454 | 19f730b8e8922284819b400162c655fd06a78b6741bc5348a971e43c4d2dca13
+  lean/Projection/FaceNet.lean | 6,468 | dbd3e72803536fa35e7ca01a7a051860fba737982888b04b24b1fd8d66002e7a
+  lean/Projection/FaceOmit.lean | 6,026 | abf0fbc57171dc182da303c79353e177ea5eb1fd92110aa3fae408214ca7189c
+  lean/Projection/FaceOptions.lean | 2,789 | 42f266003bb3a1b9038e00cd6ff4874f8915d4d464c98850e21c10eaa3932d91
+  lean/Projection/FaceRigid.lean | 5,749 | a7cde278afefbdfe839fb7ac452fb885e2bd3db9fe4d160bb0c284a04750ba01
+  lean/Projection/FaceSelect.lean | 1,653 | f798eedd2ea013dea8a106c8c4d14bae2bcbf9c82a48c889298f18c1bb7122ad
+  lean/Projection/FactorSlack.lean | 2,713 | 1bdb8e8ce7a8d1ebe0ae7faf236ad346c5c69d86a49bd279fe788536bc5847e8
+  lean/Projection/FeeDeficit.lean | 2,328 | 36aabc066bd1822961e5491fa6b3e4367b8682b74ea692fcfa33d93b0792c93d
+  lean/Projection/FeeTerm.lean | 1,763 | 884ab5e4f47b3ce6b1ffec05f2d736b7e39574f24c8027bf2cdf943b4c981cd4
+  lean/Projection/FewLights.lean | 4,395 | c3908b2813bddb868857df79897e8b4fc570179aca389b125b92b561ddf374a8
+  lean/Projection/FiberBudget.lean | 2,451 | dae378aca92d9dbf29bb19cc7602f27571ae4eb3a918d6577263d3a5fd4edb1d
+  lean/Projection/FiberSpan.lean | 3,292 | a76c76631e6719ab35725cbdf2c27eff367061482b6db8f82a6f28778417b494
+  lean/Projection/FinAverage.lean | 2,556 | 058b229b3f87f9bd9694da4f81a1731c49a64fe23779d3854f4627234830e165
+  lean/Projection/FinalCoordinates.lean | 5,656 | 2a41f6c8bd7f519098780f4ba876d3ca2d1b0611b43910613b8fd428bd0bf516
+  lean/Projection/FindSlice.lean | 2,572 | 1ab08638a8c4a195a9c9e8bc5013ad37c8c8f3c4e5243a81fc8feef00a6a04b8
+  lean/Projection/FiniteBound.lean | 6,526 | 9cf57f612b8388aa02b24609fe7aaecc043490808baddf4ec8de45c835dde958
+  lean/Projection/Flag.lean | 2,910 | 51e8bf7d0c7f7ada22fdd1ab1e95a5eff1876b75941084798bebf57fbe5a6426
+  lean/Projection/FlagChanges.lean | 1,686 | 289c1fc5f764734580940bed8024d2a828f40b17645d4eb52e0f94ce14794228
+  lean/Projection/FlagCode.lean | 3,347 | 91b998bad9996966aa165862fcd3b308118b404962deb55501f8170ca46972b5
+  lean/Projection/FlagCoeff.lean | 1,704 | 41cee308753a003b374c72e3d3394a83387e8c30c9b1a86f0be306b98d06ab80
+  lean/Projection/FlagCompact.lean | 2,597 | 45ed1b4a3a69e1da92d26e8f5978dedda0c1603b237d84064f5413b216b2ae38
+  lean/Projection/FlagForms.lean | 1,735 | 79d94ed2279fb908ce2f8e928e7f5d3d387b64b1c9f2dbb2fcc9d7b8fbc29308
+  lean/Projection/FlagHead.lean | 3,681 | d62872d73e053ae51f6da50045151dd932c30564d27a15594fbfea657a59ea2f
+  lean/Projection/FlagMGF.lean | 4,360 | 7d5ce49dce76a9a4c6fd5f464d39985e56dcf5c79023d568a30d98c98613628f
+  lean/Projection/FlagOrder.lean | 2,183 | 3e05aae55aba1d691b921533bb26af4fe20949088c74847b650a6853ec93d481
+  lean/Projection/FlagPick.lean | 2,705 | 904468b622368bdc07d64ad1f3d46f9c5d32a5e6e5e50a227dd0c55f747daf83
+  lean/Projection/FlagSeries.lean | 2,860 | f8dce1bac61b23eca7185f59ccb746b1ab260c7bb6a41b84ebc3a52b04379a6f
+  lean/Projection/FlagSmall.lean | 1,517 | f45dfb29215935ec112cbff0304f63a4840d2dd83369b80cb4012809e0da509b
+  lean/Projection/FlagUnion.lean | 2,359 | f8136a2372364f732c82a4f8090ef036d05ca12817f0037443b78adff2dd5cc5
+  lean/Projection/FormBridge.lean | 1,915 | e4a0ee073d8186daa1089724f57e7b9ba5db09d59d5540f20f2d6ecc2e7c8b11
+  lean/Projection/Four.lean | 2,303 | cc0f6d6c4f721f8c6728e1485c98533c000d4b099d60d52e434138403c04bbc1
+  lean/Projection/FrameAxis.lean | 2,050 | f4ba30b2d1437dc62a9ed2902751cd151dd161c05bb94c27a50f637936f025a4
+  lean/Projection/FrameBlocks.lean | 1,735 | 4bd02c87c5c8fac1856a2ec098b1488a855d672e5013e45c991667130de7cf01
+  lean/Projection/FrameExtend.lean | 4,231 | 8119df1282feb7fe917a20019b0369023750cc99c2013e16cde99d80df5c3095
+  lean/Projection/FramePairs.lean | 2,334 | ae6905a1f26e80a20b3ca35e66b5cbcc4a440dbdea2ec2e6462a0459f510378b
+  lean/Projection/FrameRotate.lean | 2,883 | ed7ca986602a22243961fb486a83c4ad4b49805b477bb9b822365d064f7f55e7
+  lean/Projection/FrameShift.lean | 1,972 | 9b56f22265ebcd4065b4264c239e6849e1278c580a56af40e1b48b8b3a577b31
+  lean/Projection/Frames.lean | 727 | eb0604161a08bab94a0ffa02dbead0f3ca03e1922ec176eecc2514f41aadcc41
+  lean/Projection/FrankStep.lean | 2,287 | e3b4661340424bbc5e9f0149c2f755ba13dc88507bca1ab03e6a71c9a29bb214
+  lean/Projection/FrankWolfe.lean | 3,273 | e5ad0648f4f5e1d5c18aa058573f2f821d46f47c4bd061c59e2739c4f50c74d4
+  lean/Projection/FreeBlock.lean | 2,914 | 619d71406465e12847918d0f303d6dc1938eb10fbbd934d045e5ba66f8208851
+  lean/Projection/FreeCount.lean | 888 | d2d44f1f8636177a5ef5b11fd394a07cccae9e4744c441d59383902f8681408f
+  lean/Projection/FullBits.lean | 2,565 | 2210537f04e550251de680bc2d4c4fa4c6b402f5e94162c113f0e7b26ffbba2f
+  lean/Projection/FullPlane.lean | 5,048 | e07cf6acbf00318d55ebfddb8c373642f2d5b2b473e4ad5acab92eda016b92a0
+  lean/Projection/GainOffers.lean | 5,012 | 9505d96be20556c9fbb48674034d603fcb741ca77e85ccdf181a445ea83744d3
+  lean/Projection/GlobalBackward.lean | 9,863 | 5d4cc0f628c36e192cb4e19379acbaf8a342cdad4950870fa8a41d447a4f80ec
+  lean/Projection/HalfFace.lean | 3,422 | 74af3940c714fd63f759a2355d3785fbe0d1a6ef17e9d31c6606ec6e45ace285
+  lean/Projection/HamAffine.lean | 4,284 | ef9699e66a977fe81969aef2ce5ab364c1aea6d0701da9386bbb88649529db64
+  lean/Projection/HamCube.lean | 1,860 | 066a41b99a327b48798629ea14ce95857923cad7368d669fd97c71797756763e
+  lean/Projection/HamEdges.lean | 2,685 | 3ed0a551c645accebb4b2fa33c6573ac999c16cf88abe8d958fa5dc095dc5641
+  lean/Projection/HamHoles.lean | 2,248 | a7688ae4a24cae022d2b4cc00876d9c9c4c745fcc6a6f31b4e8c6fb7642a67a8
+  lean/Projection/HamOmit.lean | 3,790 | b88617a95b901ab9d90e33b647122ce7e1e03a3f36bc177c69fcc3bc342668d4
+  lean/Projection/HamParity.lean | 2,055 | a01b4db4bf752595a8bb246f2d290dabd589b70a20168c954d847152eb09f949
+  lean/Projection/HamSquare.lean | 3,691 | 665e719de6d93e8f10459548b94068444624014e36458b8fec69e8262e8d9587
+  lean/Projection/Hamming.lean | 1,297 | b995174188f1dab3df93f29c68170a98f49faf47f71c6a61313a213dfe9e18c9
+  lean/Projection/HarmonicAsym.lean | 3,019 | 3e53f820045d1b6fcba1589f0b0b7887f62264f1540ba1937302450fcd3e52b7
+  lean/Projection/HarmonicBridge.lean | 2,509 | 40f7e33f5391ea5ecf2872211cd07633eb2b28c6efa363a6804f1d2ac1c8f224
+  lean/Projection/HarmonicFlag.lean | 1,709 | db58d63cc69c057fb47627d2141ebad0f2ca14c2a617f938a5b16bbe73a244c7
+  lean/Projection/HarmonicUpper.lean | 5,736 | e645e2a22ef01647a0f2e50c4cf0eb7cf9741bd8aebb78d63defc7b23826b5ed
+  lean/Projection/HeadCS.lean | 1,543 | fcc97ccbad6ff0381b0ff22c640a350cc97bc156af37fba01e08095aeb1c169e
+  lean/Projection/HeadSplit.lean | 2,033 | 8e8f6e1a31994a7bfa20ff674d33aa10a6a8000a8bb7efd643fe923df1632073
+  lean/Projection/HexCancel.lean | 1,807 | 541fe2de15239873dc0606341b90a704608c3747ec336a8056038eb794f68432
+  lean/Projection/HexGap.lean | 3,803 | 3cb6a629e42f87b050eca1b48752b46f7540c4f261270b093dff48a07923d7e4
+  lean/Projection/HexSort.lean | 2,331 | 13f74074141dcf8ee630b922e6439a318c2ea7d46a721f4a627f2798f2b8f523
+  lean/Projection/HexSym.lean | 3,382 | f3b3e0d3ae67794558b19710b10675599e01063b8c3dfb2203fb1b3caa3c48b2
+  lean/Projection/HighRank.lean | 3,319 | a36d4b71290f2d248d955d5331ab99d97f36d507ba74f0c63089cf8e252021a0
+  lean/Projection/HullsEquivalent.lean | 3,051 | eabd173f21cb8082eba084dfd289a8ae95e60142de2b835b21d71cac81514c87
+  lean/Projection/Independent.lean | 3,157 | 2e4b3b3eedf62c83524de2d44dd68154e2b7e67a0db10f5bec7380d1f3e37225
+  lean/Projection/InitialCells.lean | 2,657 | 7c463f33d09c51fafbff3ebae93337a16d3780422150a995d51f0d26c3f9b26b
+  lean/Projection/InitialEnergy.lean | 1,199 | 670cc6ac1e71871a529d859e495fe18321fe9aafd377ac82ed3f4f4edf581456
+  lean/Projection/IntegralTestBound.lean | 3,784 | 6f94cad6bf247c9dbd1f11eb05b663bdc98b373c61ee9557fcf38b5fb80818a2
+  lean/Projection/IntegralUniq.lean | 5,361 | 5a65b4cf07f00a3b4af09bcbf3debff582e1b236df8763449c3730413b7969a0
+  lean/Projection/IntervalHull.lean | 1,914 | a040feddf342e62186744b8acd23217db1ef80a8c358634a426085864d682664
+  lean/Projection/IntervalKeys.lean | 3,225 | 6e458f69168682253cca84e20925499cfa428feebe0f677c442afa33115d2ff7
+  lean/Projection/JExpansion.lean | 11,077 | b4378a9d2c106b3951a8e64065d59ec0804b4d66ea2d6d56f80ed94dbb9f9034
+  lean/Projection/Jensen.lean | 2,681 | 8a39d9a22e2f75167f0c8a51292840b22b16b83a16a832daa68ce13d4bba254e
+  lean/Projection/JoinIntegrable.lean | 4,052 | 2310861bd3efc9c35ca872450d47b9c7113b301515210c11947ad128f91a0e31
+  lean/Projection/Kernel.lean | 3,332 | 59126075ee3f800ca6743452b300c3a53b6979f1a5d11640d902dcf92b0d3823
+  lean/Projection/LargeFaces.lean | 672 | 76547f0e8da75498125e61a716a24d11a3da71da15a090f471fe2750aa67b4e9
+  lean/Projection/LargeKernel.lean | 5,860 | 35d9e3ddbe90c8edcf1c27eb668b4d57103b57b5827e5d61c4bc579c697eaabe
+  lean/Projection/LayerCost.lean | 1,394 | e1405b367ec8a384753830969ac9d5beda014b01ac6e280948628f7e5d33a4b7
+  lean/Projection/LayerDimension.lean | 1,848 | f57dda318009c8105142beadf704efafda438af27d1136ad73b56b2e163bb003
+  lean/Projection/LayerEnergy.lean | 2,632 | d1913f9e6f90aab394c93a05ab7ff07d09b34f3bb4ccc800a3143ee747536f8f
+  lean/Projection/LayerFrame.lean | 1,749 | bd964746e57802d5a07c300b2c7541b91b9b6b6f64aab1b3916d63befed7fb28
+  lean/Projection/LayerProof.lean | 6,785 | 4101b7cd9b2b409075c963c5231f1da354017987e6ac92fc8bd8b2533b0083ab
+  lean/Projection/LayerSum.lean | 1,609 | ca6d223185c2cbd193543de22aa8f32e45d354fb150834c49c54ca93d101abd6
+  lean/Projection/LevelIntegral.lean | 3,141 | a6eb92992c241baeddaf911a84d1294ecbef79f0da5ab9886f65dc73b35a9c43
+  lean/Projection/LevelShape.lean | 2,925 | c4a1dc16db73f4ea63f2d688b5ce072b524dc12e93ac2af09e541757528ab024
+  lean/Projection/LiftFixed.lean | 2,683 | a4a8d4ee32e485f030dd7162be6e302165249ec2d20d7ded0779aaaa9dc39eb3
+  lean/Projection/Line.lean | 2,878 | f807c9735f4cc4fd0302e883f48b706fba1268a3183425e9dc259997911962e9
+  lean/Projection/Local.lean | 3,454 | 42df60a80b899918c76f82f8364a741f283151c230d1fa9d4544da62117ca6b4
+  lean/Projection/LogBound.lean | 1,892 | 2beea50c9321dc7e6797c1efdbb09415ff6f17a1d6e3778e58317c00b549211d
+  lean/Projection/LogLimit.lean | 1,557 | 8ca5feb8c031f13d22b017838ec982a1b380bcfb56f0816c118e3d716b5222fa
+  lean/Projection/LossCross.lean | 1,217 | 6e503322af3c87e8cf06a08a69e8a010680a3473cf8feed04f386f8b55ca8209
+  lean/Projection/LossPositive.lean | 3,768 | cfbcfb8e313be1e36f89c132d128b691642888f15509ce1237fd90f10b74dad7
+  lean/Projection/Lower.lean | 2,235 | 83bb7277142a70b4b1e37d8c616c2234ed76403599486a7c330a549154f7db50
+  lean/Projection/Many.lean | 1,560 | ff12243c90ab6a56ca14900768a6a80fff3fedd8ca8b7b85db4641b61da17fab
+  lean/Projection/MarkGroups.lean | 2,473 | 48779bab6f7393a2ab6762e9b13c4d5b76f2c1f02e560c3c6c84769fb3a2a74d
+  lean/Projection/MarkedList.lean | 2,210 | a0928443b1414959be3ddfb045e93f4c2de377ef5ce22e52fca58cee78db40fb
+  lean/Projection/MassRoot.lean | 3,392 | 015f5ed2c20d90bf0ef8cf97e6c0eb66b5d97c628254c54cf3080b55859c6174
+  lean/Projection/MeanProject.lean | 1,790 | de18b0f1ee7ea7499e4e0f57ada487b03cf8c2089ea920c02e28da28c74ff452
+  lean/Projection/MeasureWeight.lean | 2,209 | eca1386eaf625b06e6dfefbfe89ac8045ba6bdc176014a1c9039895bc0233d4b
+  lean/Projection/MeshHits.lean | 2,671 | c3e15c1e552b495d42b337cddb8502271d0edf6371bed76ebcf39a20735f8f10
+  lean/Projection/MeshSpace.lean | 1,756 | 88493cff2bf501c27ee22f3a1a8b855f902cc1608923adc5a90f7e198de23094
+  lean/Projection/Metric.lean | 542 | 1d0df82bc0939e1c658cfbfcdeec0123942c06a7b1b04d2debe9b6cb24df12cf
+  lean/Projection/MetricMargin.lean | 4,436 | b169438de8961b8ce4373e1882e1f7773383e28ab79bf4c2caccfb4f49c3f0b7
+  lean/Projection/MixedBound.lean | 8,448 | f26976a1f114826fff30df8c15b27ef23e5d0aedd60958ba7b0eeaaea034bd87
+  lean/Projection/ModelPairs.lean | 1,773 | f2a9d7e8b814e06168f84969f1626e103d3f2958339dda0e943e62f75182902c
+  lean/Projection/NegligibleFee.lean | 1,338 | 40bb38a73681fd38529bfb97bd3f8f41b196a4a2883b02b60cf997fa958036b0
+  lean/Projection/Neighbors.lean | 4,894 | bb744db75f3241d6012011c0dc0dc58ef3224e13e9caa4baf6df40aa2a891198
+  lean/Projection/NormalList.lean | 2,484 | 2658c82e83b692f68bbea23a089f758d76321f3a2412051ec5ea3db174640b33
+  lean/Projection/OffersAffine.lean | 2,511 | 9a09abf40dfaead8c68cf931731d7cce1594b3e2d7788e0c7ad5315bc2ddd4c1
+  lean/Projection/OneStage.lean | 3,299 | 35a4be883c2d35db83d0cfce3147567f6a80a9e780907f1571b9fda8ed56c550
+  lean/Projection/OptimizerLower.lean | 4,143 | 42c0751a6eedb16e5c96c1cf9d3d39b5fa2aaab716765699be205b1505bfc040
+  lean/Projection/OptimizerUpper.lean | 3,062 | 1a0bc85f17ab26d1302e1315470592204f30839f519f2010587048093a69d456
+  lean/Projection/OrderedFixed.lean | 2,381 | 56a5165da98cf8665143267c649d8d6e6a704cdc140a35b214ed20cbd4674d7a
+  lean/Projection/Orthant.lean | 460 | 4de469d77e5ab46d5acf3ac27eaf0ac657202dba8aeed646a0a57080954f65d5
+  lean/Projection/OrthantBox.lean | 2,616 | 96d443ee28cca52692e93f3688b5aab1a1bf303eb69924e5ed9ac4c74db38dbf
+  lean/Projection/OrthantBudget.lean | 1,789 | 20292ffd9fcb5fc40619075efba6849b8fd2ddbea6834d1bebf11fba898b12b0
+  lean/Projection/OrthantSave.lean | 3,474 | 916191380f25800aeb75a28dd648319920b90585dcb5a6e34123432a7ff04619
+  lean/Projection/OverheadSmall.lean | 3,078 | 915d884b5452a95be1d3582194a528ec90916d0d7d45f36c56801774d96ccef9
+  lean/Projection/PairLists.lean | 2,325 | dab1dfebb17cf966f7b730a385a57637bc6fb484e2169bbdfbaba4370e9cb57a
+  lean/Projection/ParityOffers.lean | 1,761 | f8903cfa90aac29d412ef92da4f45d20fab40a4a4a426ca0e775ee156dec47f5
+  lean/Projection/Peak.lean | 9,780 | 9d7cf3843ed31c1e2d31ee1ad8838e139fa65b7885bdc585fc89683041e8c4d8
+  lean/Projection/PermuteGain.lean | 4,670 | 67559dcbc29ef544312dcc4d5b19452dc9e065c552ffe5575302bdb8095b51c0
+  lean/Projection/Perturb.lean | 5,747 | 9a019177f0c0216de0c1d884e3e3b55e5278befd5b0c93283d328e9c900c3dc3
+  lean/Projection/PerturbCell.lean | 3,123 | 185573673be908404b567466d3327c8353b089c97fb8497dceb472c822cd433e
+  lean/Projection/Phase.lean | 3,220 | 7498c779ff1a65b4a38db62381ad6a5c80ee8b173862db0a817d5057d702e5d5
+  lean/Projection/PhaseNumeric.lean | 2,569 | 6e755599cd6fdfe8234696e423bca052885f319946066b209b8e6c80f7a0cf6d
+  lean/Projection/PickRegion.lean | 4,482 | b662f15a7e579f1dc0c0bb9ec2f6128c85585e46b98ecf8f1940c3fab84db25c
+  lean/Projection/Planar.lean | 4,289 | 586df13c389fcad0a106b60a5e7a3c5405cb9e3f66825822041feb238e8d0454
+  lean/Projection/PointLight.lean | 1,421 | 8d0c29e8d03dd60c87bcb9b67080815fa7432c9386cf64a78d7c7386a7d501d3
+  lean/Projection/Polar.lean | 1,008 | 562c317f8293f4a36e7521b2f218a04c6fdb5de4638e5977582ca3c60f9808ac
+  lean/Projection/PoleAngle.lean | 3,687 | 0b635b32efa06a0205b5821a14b9068b9672fc464d819d4fdf628f497fc45c46
+  lean/Projection/PoleCompact.lean | 1,662 | 0cca6e60eae5d351f62c7b9951fc8e33f24fd3550739827d95163538d3e687fb
+  lean/Projection/PoleEstimate.lean | 5,982 | e1a57e8a08c4a0b9824a9cb8b697256f9c0ee12b28b46dc56f22804759c3a3c8
+  lean/Projection/PoleForms.lean | 3,606 | 5ac889a0bc19c96d90e8b6652adab046c8150a9a6619f7178f2e2b3be02a535d
+  lean/Projection/PoleTests.lean | 2,248 | dd3b6cbc75413b82404bb17e0570e933c8f566d88d96dc9a8cc4c5d89c07b8e5
+  lean/Projection/PosSimplex.lean | 4,005 | 6ed2a1617fb33a1de65177868d4530ce17fb28f09ce0fb24470784e5dddb452b
+  lean/Projection/Positive.lean | 3,615 | 470cf021cecfc72a45e35ac2f75e8210165b5c20c827ddf79f928b6f6f148830
+  lean/Projection/PositiveRadius.lean | 2,325 | 1fb4b990dcd0b574d3488558be33753efb98d59ba3ead275eafcc8dc99904c34
+  lean/Projection/PrimalDual.lean | 2,654 | bdde372d850557261e197a71356ce8b3b0fe1b92598baa5b17b4d0dc2e5bc2f8
+  lean/Projection/ProfileContinuity.lean | 4,739 | 37422abbbd4189e8abb8d6ff55107bef4a137fc1920d85dd7b5f25892797fd51
+  lean/Projection/ProperGain.lean | 5,236 | aa544af55533ef1c7727034a6bc2e199d05e903afdc5dc2da2c9af1167d71890
+  lean/Projection/RadiusTools.lean | 2,287 | a681fd6b3371500539eae06c7854176d4d76f13b944cb64496cef5e3e191476d
+  lean/Projection/Rate.lean | 306 | 76fd991e2804a596bbb0be601185280eeeabc19144815e652f57c6cff4c46224
+  lean/Projection/RateOpt.lean | 8,952 | fa8ac00009edc92c40eb69cb416e11629e9ef3497c4d6a1002a95d52637f1426
+  lean/Projection/RawCard.lean | 1,152 | eae28383a26c6f1be1be5f0af7df7c3805885e2d5e00c3ab756895bbcb17363d
+  lean/Projection/RayInsert.lean | 3,495 | 4da4c55b428ea2da597f2e5327dcaf087dcf308e6f432bbb1e59ae39180437e5
+  lean/Projection/RaySupport.lean | 2,108 | 7f289be4ec14bcf17d9252a5d3ba4256013e718827325807973516d097846d6a
+  lean/Projection/RegionConvex.lean | 2,628 | 2e92efab5334e2d83056a2f91a2bf7750ec18aaf78b9402916f85dd0c391e7e3
+  lean/Projection/ReindexHull.lean | 1,963 | b166ef6898875c405bb0b0352d35e6facb532bc7242ac3a322625e53794eec91
+  lean/Projection/RelFinite.lean | 4,835 | 1c6065005cdc49283dd6b24dcf95bd3d6958419f43f7b3a696a270f3d04f5459
+  lean/Projection/Reorder.lean | 2,342 | 19c5685b0d105c966d972508357e1ea0b1a0897b8adf9248d3e7f6760f140c1a
+  lean/Projection/RestrictedBasis.lean | 1,989 | 4936e9a1ecd80956de8d663f4e65f31a65e4cfcb736c21ce603edb9b8225ee00
+  lean/Projection/RestrictedBound.lean | 2,784 | 8952ae4cb46e3fcebd586ed3eae1a8e30d099aede95b922a880374ede968cce9
+  lean/Projection/RestrictedSigns.lean | 4,082 | 6a48f790f6fe6d3afef21494d85fc76d26cde02440cf8f19e2ef27529ca915b5
+  lean/Projection/Restriction.lean | 354 | 73d8628202622f9f0a6b1a40dc11bd1c8ce11d093448e1910858b585315533fb
+  lean/Projection/Rigidity.lean | 4,684 | e2e8257671c92936adf7d13e73bc327a098882a2ffa2b4d17b0a9fec57b179a5
+  lean/Projection/Root.lean | 3,111 | dc7eb93cb76fda7c5f796995ca22fbf66cc73d1509c43a557f63c1996f0f2384
+  lean/Projection/RootRegularity.lean | 2,516 | 412908feec1d4e8d14c034a92612908ad5f5f57ec1cebd8a7be77b9641587ef9
+  lean/Projection/SampleAverage.lean | 3,350 | 1899d8cff994f2ba0ab802fe2f178528480d4ef3fc861cb7c1dfefcc04698620
+  lean/Projection/SampleCombine.lean | 1,365 | 839bd442d1ade1871228b3bb9221fd1cd9fd08765c158676b07072b3312c474e
+  lean/Projection/SampleStages.lean | 3,876 | d7b460247c02419171d181310d9b716694f5e02149de740f5f99b0fc1430daf5
+  lean/Projection/Sampling.lean | 1,202 | b2ae16b0b5b35a2f1ef2c757e4f38efffbe6bacdc73af75db89ed93deecb5581
+  lean/Projection/Sandwich.lean | 3,655 | f5fa91e06b53f054a8080fd907c60dd399e49aae74b49ad9a40bd796277b627e
+  lean/Projection/ScaleOptimal.lean | 4,567 | 1ebf286cb103342c9285fd243e505fb8d045aacb805f1e928e109904520478ac
+  lean/Projection/ScaledTest.lean | 2,634 | a2cfa4cbbbe34dfbc87d4e43e4fb752a3c380411a9ebaa475d645e9f5326f010
+  lean/Projection/Schedule.lean | 2,064 | 9759ec23f8e2237dbe1abb6f3292c1a3ed56e2695cad13c98613313434f42c5e
+  lean/Projection/ScheduleWidth.lean | 1,935 | 26543e515475f35ddbc8dfca2d70935b909a4ec8468a88740d3290bccee79210
+  lean/Projection/SecondOrder.lean | 2,445 | d48e5d1c03aa9ac5f92ec35d952d14ba1826eab2428890710a1aeeac15a5dd8a
+  lean/Projection/SectionCount.lean | 1,880 | 5800779720e5c7ef33bd54b991e72040c48da36a8f3114ba9f6244474d60c58e
+  lean/Projection/Sections.lean | 980 | 0651b4aac333e2b164669ecee50dc1ba624ab2690bcc2f6772bf8131f79119e0
+  lean/Projection/Setup.lean | 1,241 | 9d740ab7bc41067907ea90a14973cf22310975c9dfe18f753bd2e4d09c1fa26a
+  lean/Projection/Shorter.lean | 7,275 | 51f7dec57e269041b72adc70d28f0e797832803d740c0da60c8f7d7696d5c269
+  lean/Projection/SingleCard.lean | 3,287 | eb880c94720ac0040ee95ea304e86f4fc03eb80aced12b1fb249a4b35b0d638b
+  lean/Projection/SlotTools.lean | 4,488 | c27012144676b7f3a0e21ad83ad5d153c4c5c678e58dd58cf98f808f216dfe0f
+  lean/Projection/Slots.lean | 9,992 | 6b7838ed2badc2ade1408aa0a9da918f32669699c589c12c5a9922033cfdd12a
+  lean/Projection/SmallCube.lean | 5,642 | 2b492d113ae031b69c770ff12403baa836628c13ef88db88eb3f99b8f6bc2132
+  lean/Projection/Spans.lean | 3,229 | ac461db249728382caeb5db63223a6c905c91c2fbdde5228574d41422f39e314
+  lean/Projection/Sparse.lean | 4,570 | be73329621b8a3cfbd3c5a7706d22bad2b8b082123bc9227f7f5b13a3b7e808a
+  lean/Projection/SparseFrame.lean | 2,297 | 2c2b52b094b1a61fbdc0228cb33904d66df0bab8910e1aca645abeeed3f24abf
+  lean/Projection/SparseList.lean | 6,414 | c0383d4b82cb45f7edf9b8657f46adb014002d00f76a7ced83c13cf3f8e53933
+  lean/Projection/SparseZeros.lean | 7,507 | f724285dea645c93011659e0466032370676e542348e0ad4723333f48438004c
+  lean/Projection/SplitLayers.lean | 3,613 | 53ccfe94daf0014344c8bc7eae21dfaa944cb15f382038a6f434f2ed38f13c98
+  lean/Projection/Stability.lean | 4,196 | 6c2758df66ec0e9497d31e078aadb8affba46a8508bb9c7ae778268d7c5feca9
+  lean/Projection/StageBasis.lean | 2,352 | 911457617ae0fe3cb7a3eb48cc04735d1285c12a12bc9468791bbb02e2b529a1
+  lean/Projection/StageOrder.lean | 1,389 | 674ec20a0abd527abcb57e69f85cb648b66a8eee02b217d1b28158cea45ac81f
+  lean/Projection/Steep.lean | 3,586 | 631a6a0f70641f7fad7b75b7a4535d9215825ead5fc5f3238b7515a275b7ed9d
+  lean/Projection/StrictProfile.lean | 5,117 | 1e1ddc3f3e0e3819020633447917c3dbe64a31819b2d5ece590cd085e4112e8e
+  lean/Projection/SuffixCompare.lean | 2,699 | 215f5b13fa997eb540820d548eee4005638b0187af7e4d54c9d25dc05eec8708
+  lean/Projection/SuffixLipschitz.lean | 6,484 | 76e05e6d5adc8386f6e6177923c71564e9b18b9657e105f4ca2b4e0521964d56
+  lean/Projection/SuffixRegular.lean | 5,185 | 6d60cb66b97d3356fcd1fd7cdde9630fe9a244907a9af2e036540a5b9508b551
+  lean/Projection/SuffixSpec.lean | 2,904 | 8d6a569fcc66551ce3f71c89a340d79df7878d4a3faea1508574456e4725373a
+  lean/Projection/SuffixTests.lean | 862 | 05b5a079d917bacae362270557630817850cc053feee49a2098eafc28651c67c
+  lean/Projection/SupportLoss.lean | 2,731 | b3e0d1b4078dcc1234aa50e1af8e18a55004ee68a9f5a708c124d0f2b5ea0870
+  lean/Projection/SurvivePair.lean | 3,046 | b61934753228fa125d3bb742b7c23f35c3b3d7fa2ce08497813e7e524518f87c
+  lean/Projection/TailCS.lean | 2,534 | 848ba3ab0c0522133ade570ddf58b467aa88f5320a7727b269f2a1006c82b547
+  lean/Projection/Taper.lean | 5,992 | 0921b0f0154f38dd0be2dc5480833b2eb5a95a06eb84575bca279e27b92f3e84
+  lean/Projection/TerminalMask.lean | 3,145 | 631b4778a98be44797094ece88e7f18c3cb7a4d8027c9c80102327248ecbc683
+  lean/Projection/TestTail.lean | 6,472 | 595504c72cdc93170ba02f9d1fe008340890089745c10a023f1291a9332c1bc4
+  lean/Projection/TestWhole.lean | 1,527 | 22a7e8e9aabbb782df4079b84aeb901bd1e473b797d8fa4f5f29a1a2518b07e0
+  lean/Projection/Threshold.lean | 1,446 | c673ca530da5962509a8c5098c212bb558eb24c0d52811bb1c4fa648179aca8b
+  lean/Projection/ThresholdAsymptotic.lean | 3,442 | 2e35ae3a61d0abcf317eec87729c14d67eef3d748606efdbe4fec677c15d2285
+  lean/Projection/TiltCover.lean | 5,341 | 3df3091f9e2ea601d3262e223474c54ecb22ca81d7ddaeaaf633d9723c750468
+  lean/Projection/TiltSequence.lean | 2,074 | 2aa4084a1f838adbbcb358747711dcd05ccf3f57f0993f6d9818fecd3b9a0b6f
+  lean/Projection/Towers.lean | 3,510 | 6cce9794e2f2257b771b0fe4fb41dccf7ec679576fba6a62330b923673de3bde
+  lean/Projection/Transport.lean | 8,413 | 6c8cb6e1fa4dc28e3b81c01b50559499d206d95d6064610bd2ac389fdb2d3e21
+  lean/Projection/TwoLists.lean | 4,557 | 992fc3137449c8d502dc59308075e340f6f777664686d9f88fa2935862384e21
+  lean/Projection/UniformTest.lean | 3,764 | 7663a6b6791ebe84e3e37b1ffb017f187f35cc21bad1dbe32470d9854a8cbc5a
+  lean/Projection/UniquenessODE.lean | 9,521 | 41ecbaddf11f60a8b40b7358a429c1b27824fe230da33c6538e9c891f8897794
+  lean/Projection/UnitGrid.lean | 6,549 | 05e4f07fa34047910a1acd98daf389106cb0ce4774fa5aedc9b83a66139a211e
+  lean/Projection/UnitRoot.lean | 2,022 | 0ec276c22411ec1ae02f974f2e1b949f6adaa1509c0a0530fdb07ebdea97df54
+  lean/Projection/Upper.lean | 4,807 | 31212474afa1c88ad9355dbb86b5fa7607de801821c50d10a579cb5d5b33697b
+  lean/Projection/ValueBounds.lean | 2,874 | fe2ea9f8da06e02114226d89149d13e99854e3566bf96ea452571bf76d016976
+  lean/Projection/VaryingMean.lean | 5,181 | 8f8b326e4d0b5975edb78578236d0b2ec068a9fa6c9c2d8517da97633d45fc5a
+  lean/Projection/VectorHits.lean | 2,527 | 2bd881d28179c83ed27aed04edfa253b7ee5b4bb52541946afa1dffa68a627f7
+  lean/Projection/VertexSave.lean | 6,655 | fec84c034e3ab24f6eb90911bb0740f6e25f9923b5c5bdbd9b1dcb8394d5ead9
+  lean/Projection/WIntegrable.lean | 2,665 | 70448d7a29d5150d6ffe453633d97a0e07d22d91e81d05eb471e6241bf0c6762
+  lean/Projection/WallBounds.lean | 3,663 | 119c061d4e5db832192ef6223a490e6d4e4c1019c7863465d2afa45a86a137f6
+  lean/Projection/WaterFill.lean | 3,283 | ba1fb75e27a9494a469928a6ea177d626a45cfad964c4517afd02be8e8387759
+  lean/Projection/WeightCard.lean | 2,716 | d1ad6569ba22c79f16852e1b3e6cb56a1fb8841a0ba3a6078282731aa33bef09
+  lean/Projection/WeightedDifference.lean | 2,417 | 461c1e0620c5975c948ebd4ca8587218bdd720b809a1fe286567cf8b7b9accc0
+  lean/Projection/Weights.lean | 3,925 | 2ef5bd59cfea5d518b2fc4d061a67fe6141ec3d5bd891c285c6864a0e22a9cb5
+  lean/Projection/WindowEstimate.lean | 3,611 | 01d7dfc7528669bcec7500b750443d0d1cfe407ce3f899a0eacb2ccded392cdd
+  lean/Projection/WindowFee.lean | 3,755 | 72bbbc3c2848724074aa083caf9e6a594936ef9e194afd79b10a121e3ba5dd6d
+  lean/Projection/WindowLoss.lean | 3,949 | 21e0213b6eb626c33395e63bd14da5e5b9e9cf94749c2422e65865ac6a95d05a
+  lean/Projection/WindowTarget.lean | 3,759 | 3cce77b128fb1ce03fe2ef1cb67d85cc47f19f9965feaa7fa7f772145f8e268a
+  lean/Projection/ZeroRay.lean | 1,503 | c07289936eabdbe6a6ad1103ed5cbf104f778788b90e4051aa2db01d1597f6b7
+  lean/Projection.lean | 1,144 | 089b4ba0a9808619bb5d3f900860896b02f80c7fc583bf338cde6459137c6880
+  lean/README.md | 3,514 | 91d4409a4024ddc8b9ed9733d39305065601c7750c733466e54e207d009022f6
+  lean/WHAT_TO_READ.md | 14,989 | cda81563eecd5d43c5c6845fd53f234bb6cf8f0bc35144b3e729cf1f7b41bd7c
+  lean/comparator.json | 1,488 | 6ad230e9d6a1795dc49f749f4f9345daf604e303e392f37cb7063c1759f005fc
+  lean/lake-manifest.json | 3,198 | 51080f34071151cb5828602a5942ecc9bd3f168269b5dc4573ce31b2f6a9d2c1
+  lean/lakefile.toml | 526 | 4e4e65cc8cb4aa925d7b2a923a3d648cd304cf3dd24aacf0ede5a9b21200dce7
+  lean/lean-toolchain | 25 | 8fb7c58358b1b6d48fcc33c9b1346e0b3e1e0fca517e1e3c0f8d36860b75c205
+  lean/scripts/check.sh | 1,790 | c0d9551335d53fb143ab9c9bcb78834dc6e16ab916dbf573d69a696795dbd1ce
+
+Cryptographic Proof Files in This Folder
+----------------------------------------
+- RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 10d045db561708627e7c79d55ff391122c152a731c317d9f8e9e0b8c69c9a980) at 2026-12-30 06:17:58 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 10d045db561708627e7c79d55ff391122c152a731c317d9f8e9e0b8c69c9a980) — Pending Bitcoin confirmation — submitted 2026-12-30 06:17 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+
+Public Links & Third-Party Web Archives
+---------------------------------------
+- Zenodo: https://doi.org/10.5281/zenodo.25767553
+- GitHub: https://github.com/david44hello/paper_hadwiger_illumination_projections/tree/main/lean
+- Wayback Machine (https://doi.org/10.5281/zenodo.25767553): unavailable (Best-effort ping did not complete within 6s (TimeoutError: The read operation timed out))
+- Wayback Machine (https://github.com/david44hello/paper_hadwiger_illumination_projections/tree/main/lean): unavailable (Best-effort ping did not complete within 6s (TimeoutError: The read operation timed out))
+- Software Heritage (https://github.com/david44hello/paper_hadwiger_illumination_projections): accepted -> https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https%3A%2F%2Fgithub.com%2Fdavid44hello%2Fpaper_hadwiger_illumination_projections (Save request status: accepted)
+
+How Anyone Can Independently Verify This Proof
+----------------------------------------------
+
+1. Check that the artifact files match the signed manifest:
+   (cd ../.. && sha256sum -c timestamps/lean_v1/SHA256SUMS.txt)
+2. Verify the OpenTimestamps Bitcoin proof (no installation required):
+   - Drag and drop SHA256SUMS.txt and SHA256SUMS.txt.ots onto https://opentimestamps.org
+   - Or from the command line (opentimestamps-client):
+     ots verify SHA256SUMS.txt.ots
+3. Verify the instant RFC 3161 UTC timestamp with standard OpenSSL:
+   openssl ts -verify -in SHA256SUMS.txt.tsr -data SHA256SUMS.txt -CAfile /etc/ssl/certs/ca-certificates.crt
+   openssl ts -reply -in SHA256SUMS.txt.tsr -text
