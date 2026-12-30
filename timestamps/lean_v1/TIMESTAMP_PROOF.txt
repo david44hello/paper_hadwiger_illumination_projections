@@ -1,5 +1,5 @@
-Cryptographic Timestamp Proof — paper_hadwiger_illumination_projections lean_v1
-===============================================================================
+Cryptographic Timestamp Proof — paper_hadwiger_illumination_projections (lean_v1)
+=================================================================================
 
 This document certifies the exact cryptographic SHA-256 fingerprint(s) of the artifact(s) listed below
 at the stated UTC time(s), using zero-trust, independently verifiable third-party timestamping protocols.
@@ -7,11 +7,11 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 
 Timestamp Status at a Glance
 ----------------------------
-- Certified Artifact / Version: paper_hadwiger_illumination_projections lean_v1
+- Certified Artifact / Version: paper_hadwiger_illumination_projections (lean_v1)
 - Proof Package Generated: 2026-12-30 06:18:04 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: 10d045db561708627e7c79d55ff391122c152a731c317d9f8e9e0b8c69c9a980
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-30 06:17:58 UTC (signed by DigiCert, serial 0x2AE46E6113EF1D69F3DC304CDFC1D178; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-30 06:17 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #982272 at 2026-12-30 06:46:56 UTC (block hash 000000000000000000014ef9fd1053333e03fc457f28c5d08b390de1486d5e69; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -378,7 +378,7 @@ Certified Files & Exact SHA-256 Fingerprints
 Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 10d045db561708627e7c79d55ff391122c152a731c317d9f8e9e0b8c69c9a980) at 2026-12-30 06:17:58 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 10d045db561708627e7c79d55ff391122c152a731c317d9f8e9e0b8c69c9a980) — Pending Bitcoin confirmation — submitted 2026-12-30 06:17 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 10d045db561708627e7c79d55ff391122c152a731c317d9f8e9e0b8c69c9a980) — Confirmed in Bitcoin block #982272 at 2026-12-30 06:46:56 UTC (block 000000000000000000014ef9fd1053333e03fc457f28c5d08b390de1486d5e69).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------
@@ -392,7 +392,7 @@ How Anyone Can Independently Verify This Proof
 ----------------------------------------------
 
 1. Check that the artifact files match the signed manifest:
-   (cd ../.. && sha256sum -c timestamps/lean_v1/SHA256SUMS.txt)
+   sha256sum -c SHA256SUMS.txt
 2. Verify the OpenTimestamps Bitcoin proof (no installation required):
    - Drag and drop SHA256SUMS.txt and SHA256SUMS.txt.ots onto https://opentimestamps.org
    - Or from the command line (opentimestamps-client):
